@@ -65,16 +65,3 @@ background: white
 audio::-webkit-media-controls-panel{
  background: white
 }
-
-
-.about{
- text-align: center;
-    max-width: 750px;
-    margin: 0px auto;
-    align-items: center;
-    justify-content: center;
-
-}
-.about image{
-justify-content: center;
-} 
