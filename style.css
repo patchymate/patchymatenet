@@ -1,6 +1,5 @@
 body {
     text-align: center;
-    max-width: 750px;
     margin: 0px auto;
     padding-left: 5vw;
     padding-right: 5vw;
@@ -64,4 +63,14 @@ background: white
 }
 audio::-webkit-media-controls-panel{
  background: white
+}
+
+.about {
+        max-width: 750px;
+        justify-content: center;
+        text-align: center;
+}
+
+.index {
+        max-width: 750px;
 }
